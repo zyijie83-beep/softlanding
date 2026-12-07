@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">SoftLanding 安落 — 深色背景版</title>
+  <desc id="desc">金色飞鸟与暖白色字标。</desc>
+  <g fill="none" stroke="#c7ab78" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="4.5" d="M437 250 C401 256 358 254 314 243 C268 231 223 211 184 190 C198 222 221 249 257 267 C289 283 330 285 367 275 C337 291 301 297 270 292 C284 305 303 314 326 319 C348 324 371 321 390 312 C377 326 360 335 341 338 C356 344 372 345 387 342 C404 338 417 326 425 308"/>
+    <path stroke-width="3.5" d="M195 205 C230 234 274 253 319 258 C350 262 379 259 406 251 M250 269 C280 282 321 284 354 277 M294 300 C321 311 352 310 377 302 M351 326 C373 328 397 319 411 303"/>
+    <path stroke-width="4.5" d="M463 250 C499 256 542 254 586 243 C632 231 677 211 716 190 C702 222 679 249 643 267 C611 283 570 285 533 275 C563 291 599 297 630 292 C616 305 597 314 574 319 C552 324 529 321 510 312 C523 326 540 335 559 338 C544 344 528 345 513 342 C496 338 483 326 475 308"/>
+    <path stroke-width="3.5" d="M705 205 C670 234 626 253 581 258 C550 262 521 259 494 251 M650 269 C620 282 579 284 546 277 M606 300 C579 311 548 310 523 302 M549 326 C527 328 503 319 489 303"/>
+    <path stroke-width="4.5" d="M437 250 C438 228 435 211 426 198 C437 201 443 198 450 194 C458 190 467 192 473 198 C461 199 456 209 456 225 C456 251 463 281 476 310 C486 331 500 350 517 368 C488 358 467 346 450 329 C433 346 412 358 383 368 C400 350 414 331 424 310 C437 281 444 251 444 225"/>
+    <path stroke-width="3.5" d="M450 278 C450 300 443 317 432 332 M450 278 C450 300 457 317 468 332"/>
+  </g>
+  <text x="450" y="463" text-anchor="middle" fill="#f5f3ed" font-family="Georgia, 'Times New Roman', serif" font-size="63" letter-spacing="8">SOFTLANDING</text>
+  <text x="450" y="511" text-anchor="middle" fill="#c7ab78" font-family="Arial, sans-serif" font-size="20" letter-spacing="5">INFORMATION SECRETARY</text>
+  <path d="M335 548 H386 M514 548 H565" fill="none" stroke="#c7ab78" stroke-width="1.5"/>
+  <text x="450" y="556" text-anchor="middle" fill="#c7ab78" font-family="'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" letter-spacing="7">安落</text>
+  <text x="450" y="607" text-anchor="middle" fill="#c7ab78" font-family="Arial, sans-serif" font-size="13" letter-spacing="3.3">YOUR DIGITAL LIFE, CONSIDERED</text>
+</svg>
