@@ -13,6 +13,25 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <section class="welcome" id="welcome" aria-labelledby="welcome-name" tabindex="-1" hidden>
+    <div class="welcome-atmosphere" aria-hidden="true"><div class="welcome-light"></div><div class="welcome-orbit orbit-one"></div><div class="welcome-orbit orbit-two"></div></div>
+    <div class="welcome-top">
+      <span class="welcome-signature">YOUR DIGITAL LIFE, CONSIDERED</span>
+      <div class="welcome-tools">
+        <button class="welcome-motion" type="button" aria-pressed="false" aria-label="暂停背景动画" data-label-zh="暂停背景动画" data-label-en="Pause background motion"><svg class="pause-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 5v10M13 5v10"/></svg><svg class="play-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m7 5 8 5-8 5Z"/></svg></button>
+        <button class="language welcome-language" data-language-toggle type="button" aria-pressed="false" aria-label="Switch to English"><span class="lang-zh">中</span><span aria-hidden="true">/</span><span class="lang-en">EN</span></button>
+      </div>
+    </div>
+    <div class="welcome-center">
+      <img class="welcome-mark" src="brand/dove/softlanding-dove-mark.svg" alt="SoftLanding 飞鸟标志" data-alt-zh="SoftLanding 飞鸟标志" data-alt-en="SoftLanding dove emblem" width="550" height="200">
+      <h2 id="welcome-name">SOFTLANDING</h2>
+      <p class="welcome-chinese">安落</p>
+      <div class="welcome-copy"><p class="welcome-role" data-zh="你的个人信息秘书" data-en="Your personal information secretary">你的个人信息秘书</p><p class="welcome-description" data-zh="从订阅、账单到家庭数字安全，<br>让重要的事清晰、有序，由你掌控。" data-en="From subscriptions and bills to your family's digital safety.<br> A clearer view of what matters. Always on your terms.">从订阅、账单到家庭数字安全，<br>让重要的事清晰、有序，由你掌控。</p></div>
+      <div class="welcome-actions"><button class="welcome-enter" type="button" data-enter-site><span data-zh="探索安落" data-en="Explore SoftLanding">探索安落</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button><a class="welcome-report" href="#report" data-enter-report><span data-zh="先看一份月报" data-en="Preview a report">先看一份月报</span></a></div>
+    </div>
+    <div class="welcome-bottom"><span data-zh="深圳 · 试点筹备中" data-en="SHENZHEN · PILOT IN PREPARATION">深圳 · 试点筹备中</span><span>ONE ACCOUNT. YOUR RULES.</span></div>
+  </section>
+  <div class="site-content" id="site-content">
   <a class="skip" href="#main" data-zh="跳至主要内容" data-en="Skip to content">跳至主要内容</a>
   <header class="site-header">
     <div class="wrap header-row">
@@ -27,7 +46,7 @@
         <a href="#pricing" data-zh="试点价格" data-en="Pricing">试点价格</a>
       </nav>
       <div class="header-tools">
-        <button class="language" type="button" aria-pressed="false" aria-label="Switch to English">中 <span>/</span> EN</button>
+        <button class="language" data-language-toggle type="button" aria-pressed="false" aria-label="Switch to English"><span class="lang-zh">中</span><span aria-hidden="true">/</span><span class="lang-en">EN</span></button>
         <a class="header-cta" href="#method"><span data-zh="认识安落" data-en="Meet SoftLanding">认识安落</span><span aria-hidden="true">↗</span></a>
         <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单"><span></span><span></span></button>
       </div>
@@ -37,7 +56,7 @@
   <main id="main">
     <section class="hero wrap" id="top">
       <div class="hero-title">
-        <h1 data-zh="你的信息秘书，<br>让数字生活<span>更清晰。</span>" data-en="Your information<br><span>secretary.</span>">你的信息秘书，<br>让数字生活<span>更清晰。</span></h1>
+        <h1 tabindex="-1" data-zh="你的信息秘书，<br>让数字生活<span>更清晰。</span>" data-en="Your information<br><span>secretary.</span>">你的信息秘书，<br>让数字生活<span>更清晰。</span></h1>
       </div>
       <div class="hero-side">
         <p class="kicker"><span class="live-dot"></span><span data-zh="深圳首发 · 正在筹备" data-en="SHENZHEN PILOT · IN PREPARATION">深圳首发 · 正在筹备</span></p>
@@ -114,5 +133,7 @@
     <section class="closing"><div class="wrap closing-layout"><h2 data-zh="你的生活，<br>值得更清爽。" data-en="A clearer life<br>starts with the details.">你的生活，<br>值得更清爽。</h2><div><p data-zh="SoftLanding 安落正在筹备深圳试点。服务开放时间与真实联络方式，将在准备完成后公布。" data-en="SoftLanding is preparing a pilot in Shenzhen. Availability and contact details will be shared when ready.">SoftLanding 安落正在筹备深圳试点。服务开放时间与真实联络方式，将在准备完成后公布。</p><a class="arrow-link" href="#top"><span data-zh="回到顶部" data-en="Back to top">回到顶部</span><span aria-hidden="true">↑</span></a></div></div></section>
   </main>
   <footer><div class="wrap footer-row"><a class="brand" href="#top" aria-label="SoftLanding 安落"><img class="brand-lockup" src="brand/dove/softlanding-dove-english-white.svg" alt="SoftLanding Information Secretary 安落" width="128" height="100"></a><p data-zh="© 2026 SOFTLANDING · 网站概念" data-en="© 2026 SOFTLANDING · WEBSITE CONCEPT">© 2026 SOFTLANDING · 网站概念</p><a class="photo-credit" href="https://unsplash.com/">PHOTO: UNSPLASH</a></div></footer>
+  <div class="welcome-replay-row"><button class="welcome-replay" type="button" data-open-welcome data-zh="重温品牌欢迎页" data-en="Revisit the welcome page" hidden>重温品牌欢迎页</button></div>
+  </div>
 </body>
 </html>
